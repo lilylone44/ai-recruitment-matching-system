@@ -1,0 +1,28 @@
+id,summary,ML,DA,FE
+C01,"Python, scikit-learn, pandas and SQL. Built machine learning classifiers; model evaluation using F1 and held-out tests. Git version control.",3,2,0
+C02,"Python and SQL; trained predictive models with sklearn; assessed model performance using cross-validation. Maintained reproducible experiments with Git.",3,2,0
+C03,"Python, pandas and NumPy. Compared machine learning models and reported precision and recall; no database experience mentioned.",3,1,0
+C04,"Python and SQL. Built regression and classification notebooks; learning model evaluation. Used Git in coursework.",2,2,0
+C05,"Python, pandas, SQL. Cleaned datasets and created visual reports; introductory predictive modelling coursework.",2,2,0
+C06,"Python scripting, Linux and Git. Coursework in machine learning, without practical experiments described.",1,1,0
+C07,"Python and SQL automation for inventory records. No modelling projects described.",1,1,0
+C08,"Research assistant: reviewed scientific literature, documented experiments, used spreadsheets for summaries.",1,1,0
+C09,"SQL, Python, pandas, statistics, data analysis and data visualization. Built Power BI dashboards and presented findings.",2,3,0
+C10,"PostgreSQL queries, statistical analysis, exploratory data analysis and Tableau visualizations. Produced monthly stakeholder reports.",1,3,0
+C11,"SQL, statistics, Excel and data analysis. Created dashboards using Power BI and checked reporting data quality.",1,3,0
+C12,"SQL and data visualization using charts. Analysed survey results with descriptive statistics; learning Python.",1,2,0
+C13,"Pandas, Python and data analysis. Created visualizations and summary reports; introductory statistics.",1,2,0
+C14,"Excel pivot tables, reporting and basic SQL. Experience coordinating monthly operational reports.",0,1,0
+C15,"Business support: managed meeting schedules and maintained spreadsheet records.",0,1,0
+C16,"Accounting assistant: reconciled invoices, maintained records and prepared expense summaries.",0,1,0
+C17,"JavaScript, HTML, CSS and React. Built responsive interfaces with REST API integration, Git and unit testing.",0,0,3
+C18,"JS, HTML5, CSS3, ReactJS and Git. Integrated REST APIs and implemented accessible UI components.",0,0,3
+C19,"JavaScript, HTML and CSS. Developed React components and automated frontend tests.",0,0,3
+C20,"HTML, CSS and JavaScript. Built responsive sites and learned React; used Git.",0,0,2
+C21,"React and JavaScript. Built reusable UI components and integrated an API; limited CSS experience described.",0,0,2
+C22,"HTML and CSS static websites, basic JavaScript, and visual design coursework.",0,0,1
+C23,"Graphic design, illustration and presentation layouts; no coding projects described.",0,0,1
+C24,"Event coordination, customer service and administrative support.",0,0,0
+C25,"Interested in machine learning, SQL, Python, model evaluation, React, JavaScript, HTML, CSS and statistics; no completed technical projects described.",1,1,1
+C26,"Python, SQL, machine learning, model evaluation, scikit-learn. Course project compared text classifiers with accuracy and F1.",3,2,0
+C27,"JavaScript, HTML, CSS and React; maintained a personal portfolio and tested forms. Also studied SQL basics.",0,1,3

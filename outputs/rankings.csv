@@ -1,0 +1,82 @@
+role,rank,candidate_id,hybrid,tfidf,matched_required,missing_required,synthetic_label
+ML,1,C01,0.8068393276103303,0.22735731044132135,python; machine learning; model evaluation; sql,,3
+ML,2,C02,0.7417848873447151,0.16713954937886064,python; machine learning; model evaluation; sql,,3
+ML,3,C26,0.7109052679817275,0.24362107192690985,python; machine learning; model evaluation; sql,,3
+ML,4,C04,0.6970869196263682,0.18834767850547252,python; machine learning; model evaluation; sql,,2
+ML,5,C25,0.6379243100889916,0.15169724035596682,python; machine learning; model evaluation; sql,,1
+ML,6,C03,0.5403788187519252,0.16151527500770088,python; machine learning; model evaluation,sql,3
+ML,7,C05,0.5182106607549887,0.07284264301995504,python; machine learning; sql,model evaluation,2
+ML,8,C06,0.38754252821957613,0.1501701128783045,python; machine learning,model evaluation; sql,1
+ML,9,C09,0.35960418646071846,0.038416745842873974,python; sql,machine learning; model evaluation,2
+ML,10,C12,0.31152428298710644,0.04609713194842578,python; sql,machine learning; model evaluation,1
+ML,11,C07,0.30750099908911244,0.030003996356449764,python; sql,machine learning; model evaluation,1
+ML,12,C13,0.20908450944223708,0.036338037768948415,python,machine learning; model evaluation; sql,1
+ML,13,C27,0.1521900170807175,0.00876006832287002,sql,python; machine learning; model evaluation,0
+ML,14,C14,0.1521668988680562,0.008667595472224806,sql,python; machine learning; model evaluation,0
+ML,15,C11,0.15199244756043734,0.007969790241749384,sql,python; machine learning; model evaluation,1
+ML,16,C10,0.15,0.0,sql,python; machine learning; model evaluation,1
+ML,17,C20,0.053983859137685525,0.015935436550742112,,python; machine learning; model evaluation; sql,0
+ML,18,C17,0.05334761218296228,0.013390448731849146,,python; machine learning; model evaluation; sql,0
+ML,19,C18,0.053202930820559685,0.01281172328223875,,python; machine learning; model evaluation; sql,0
+ML,20,C08,0.005641154309398213,0.022564617237592854,,python; machine learning; model evaluation; sql,1
+ML,21,C15,0.0,0.0,,python; machine learning; model evaluation; sql,0
+ML,22,C16,0.0,0.0,,python; machine learning; model evaluation; sql,0
+ML,23,C19,0.0,0.0,,python; machine learning; model evaluation; sql,0
+ML,24,C21,0.0,0.0,,python; machine learning; model evaluation; sql,0
+ML,25,C22,0.0,0.0,,python; machine learning; model evaluation; sql,0
+ML,26,C23,0.0,0.0,,python; machine learning; model evaluation; sql,0
+ML,27,C24,0.0,0.0,,python; machine learning; model evaluation; sql,0
+DA,1,C09,0.8475248117322538,0.39009924692901504,sql; data analysis; statistics; data visualization,,3
+DA,2,C11,0.7039590149400071,0.21583605976002823,sql; data analysis; statistics; data visualization,,3
+DA,3,C12,0.6887617692133459,0.15504707685338323,sql; data analysis; statistics; data visualization,,2
+DA,4,C10,0.6318336331950306,0.1273345327801226,sql; data analysis; statistics; data visualization,,3
+DA,5,C13,0.5898596661555191,0.15943866462207681,data analysis; statistics; data visualization,sql,2
+DA,6,C05,0.4194660852890468,0.07786434115618723,sql; data visualization,data analysis; statistics,2
+DA,7,C25,0.35817838721052786,0.032713548842111626,sql; statistics,data analysis; data visualization,1
+DA,8,C01,0.25725142186202565,0.029005687448102575,sql,data analysis; statistics; data visualization,2
+DA,9,C07,0.2056219910727603,0.02248796429104125,sql,data analysis; statistics; data visualization,1
+DA,10,C04,0.20468471727990473,0.018738869119619025,sql,data analysis; statistics; data visualization,2
+DA,11,C26,0.20397467036964373,0.01589868147857504,sql,data analysis; statistics; data visualization,2
+DA,12,C02,0.2036824667665819,0.014729867066327618,sql,data analysis; statistics; data visualization,2
+DA,13,C14,0.15705762401512496,0.0282304960604999,sql,data analysis; statistics; data visualization,1
+DA,14,C27,0.15221028681802243,0.008841147272089699,sql,data analysis; statistics; data visualization,1
+DA,15,C03,0.11138822221629122,0.04555288886516488,,sql; data analysis; statistics; data visualization,1
+DA,16,C06,0.05247887151816641,0.009915486072665642,,sql; data analysis; statistics; data visualization,1
+DA,17,C08,0.0,0.0,,sql; data analysis; statistics; data visualization,1
+DA,18,C15,0.0,0.0,,sql; data analysis; statistics; data visualization,1
+DA,19,C16,0.0,0.0,,sql; data analysis; statistics; data visualization,1
+DA,20,C17,0.0,0.0,,sql; data analysis; statistics; data visualization,0
+DA,21,C18,0.0,0.0,,sql; data analysis; statistics; data visualization,0
+DA,22,C19,0.0,0.0,,sql; data analysis; statistics; data visualization,0
+DA,23,C20,0.0,0.0,,sql; data analysis; statistics; data visualization,0
+DA,24,C21,0.0,0.0,,sql; data analysis; statistics; data visualization,0
+DA,25,C22,0.0,0.0,,sql; data analysis; statistics; data visualization,0
+DA,26,C23,0.0,0.0,,sql; data analysis; statistics; data visualization,0
+DA,27,C24,0.0,0.0,,sql; data analysis; statistics; data visualization,0
+FE,1,C17,0.8298180805716177,0.3192723222864708,javascript; html; css; react,,3
+FE,2,C18,0.7236124306896968,0.09444972275878734,javascript; html; css; react,,3
+FE,3,C19,0.6851830752017671,0.14073230080706856,javascript; html; css; react,,3
+FE,4,C20,0.6837832389529541,0.13513295581181628,javascript; html; css; react,,2
+FE,5,C27,0.6806813716008365,0.12272548640334616,javascript; html; css; react,,3
+FE,6,C25,0.6222368278565209,0.08894731142608363,javascript; html; css; react,,1
+FE,7,C21,0.5317343381737136,0.12693735269485462,javascript; css; react,html,2
+FE,8,C22,0.4673036229211613,0.06921449168464541,javascript; html; css,react,1
+FE,9,C06,0.053945430803614164,0.015781723214456686,,javascript; html; css; react,0
+FE,10,C04,0.05372565655808797,0.0149026262323519,,javascript; html; css; react,0
+FE,11,C02,0.05292858337955239,0.011714333518209588,,javascript; html; css; react,0
+FE,12,C01,0.0529072480162161,0.011628992064864422,,javascript; html; css; react,0
+FE,13,C03,0.0,0.0,,javascript; html; css; react,0
+FE,14,C05,0.0,0.0,,javascript; html; css; react,0
+FE,15,C07,0.0,0.0,,javascript; html; css; react,0
+FE,16,C08,0.0,0.0,,javascript; html; css; react,0
+FE,17,C09,0.0,0.0,,javascript; html; css; react,0
+FE,18,C10,0.0,0.0,,javascript; html; css; react,0
+FE,19,C11,0.0,0.0,,javascript; html; css; react,0
+FE,20,C12,0.0,0.0,,javascript; html; css; react,0
+FE,21,C13,0.0,0.0,,javascript; html; css; react,0
+FE,22,C14,0.0,0.0,,javascript; html; css; react,0
+FE,23,C15,0.0,0.0,,javascript; html; css; react,0
+FE,24,C16,0.0,0.0,,javascript; html; css; react,0
+FE,25,C23,0.0,0.0,,javascript; html; css; react,1
+FE,26,C24,0.0,0.0,,javascript; html; css; react,0
+FE,27,C26,0.0,0.0,,javascript; html; css; react,0

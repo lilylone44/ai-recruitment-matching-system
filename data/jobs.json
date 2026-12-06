@@ -1,0 +1,5 @@
+[
+ {"id":"ML", "title":"Junior Machine Learning Engineer", "description":"Develop Python machine learning models, prepare datasets, evaluate classification performance, and communicate reproducible experiments.", "required":["python","machine learning","model evaluation","sql"], "preferred":["scikit-learn","git","pandas"]},
+ {"id":"DA", "title":"Junior Data Analyst", "description":"Query relational databases, clean data, build reports and dashboards, and communicate statistical findings to stakeholders.", "required":["sql","data analysis","statistics","data visualization"], "preferred":["python","pandas","power bi"]},
+ {"id":"FE", "title":"Junior Frontend Developer", "description":"Build accessible responsive web interfaces, implement reusable components, integrate APIs, and test client-side applications.", "required":["javascript","html","css","react"], "preferred":["git","api integration","testing"]}
+]

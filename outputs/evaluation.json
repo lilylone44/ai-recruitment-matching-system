@@ -1,0 +1,86 @@
+{
+  "n_candidates": 27,
+  "n_roles": 3,
+  "n_pairs": 81,
+  "metrics": [
+    {
+      "role": "ML",
+      "method": "tfidf",
+      "ndcg_at_5": 0.9866232943931766,
+      "precision_at_5": 1,
+      "average_precision": 0.9214285714285713,
+      "accuracy_at_0_5": 0.7407407407407407,
+      "precision_at_0_5": 0.0,
+      "recall_at_0_5": 0.0
+    },
+    {
+      "role": "ML",
+      "method": "hybrid",
+      "ndcg_at_5": 0.9033484669184326,
+      "precision_at_5": 0.8,
+      "average_precision": 0.9240362811791383,
+      "accuracy_at_0_5": 0.9259259259259259,
+      "precision_at_0_5": 0.8571428571428571,
+      "recall_at_0_5": 0.8571428571428571
+    },
+    {
+      "role": "DA",
+      "method": "tfidf",
+      "ndcg_at_5": 0.9859056632751823,
+      "precision_at_5": 1,
+      "average_precision": 0.885103785103785,
+      "accuracy_at_0_5": 0.6296296296296297,
+      "precision_at_0_5": 0.0,
+      "recall_at_0_5": 0.0
+    },
+    {
+      "role": "DA",
+      "method": "hybrid",
+      "ndcg_at_5": 0.9913646294746145,
+      "precision_at_5": 1,
+      "average_precision": 0.932651515151515,
+      "accuracy_at_0_5": 0.8148148148148148,
+      "precision_at_0_5": 1.0,
+      "recall_at_0_5": 0.5
+    },
+    {
+      "role": "FE",
+      "method": "tfidf",
+      "ndcg_at_5": 0.9357070198635064,
+      "precision_at_5": 1,
+      "average_precision": 1.0,
+      "accuracy_at_0_5": 0.7777777777777778,
+      "precision_at_0_5": 0.0,
+      "recall_at_0_5": 0.0
+    },
+    {
+      "role": "FE",
+      "method": "hybrid",
+      "ndcg_at_5": 0.9948189840222262,
+      "precision_at_5": 1,
+      "average_precision": 0.976190476190476,
+      "accuracy_at_0_5": 0.9629629629629629,
+      "precision_at_0_5": 0.8571428571428571,
+      "recall_at_0_5": 1.0
+    }
+  ],
+  "macro_average": {
+    "tfidf": {
+      "ndcg_at_5": 0.9694119925106217,
+      "precision_at_5": 1,
+      "average_precision": 0.9355107855107854,
+      "accuracy_at_0_5": 0.7160493827160493,
+      "precision_at_0_5": 0.0,
+      "recall_at_0_5": 0.0
+    },
+    "hybrid": {
+      "ndcg_at_5": 0.9631773601384245,
+      "precision_at_5": 0.9333333333333333,
+      "average_precision": 0.9442927575070431,
+      "accuracy_at_0_5": 0.9012345679012346,
+      "precision_at_0_5": 0.9047619047619048,
+      "recall_at_0_5": 0.7857142857142857
+    }
+  },
+  "metadata_invariance_all_roles": true
+}
