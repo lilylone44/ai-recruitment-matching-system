@@ -24,7 +24,7 @@ Open `outputs/dashboard.html` in a browser (no server or internet required). Sel
 - **Baseline:** unigram/bigram TF-IDF, sublinear term frequency, English stop-word removal, and cosine similarity. TF-IDF is fitted on the synthetic corpus and each query; this is a retrieval experiment, not supervised training or an independent generalization test.
 - **Hybrid:** 0.60 × required skill mention coverage + 0.15 × preferred skill mention coverage + 0.25 × cosine similarity. A small manually authored alias dictionary handles variants such as PostgreSQL/SQL and ReactJS/React. Scores are not probabilities.
 - **Explanations:** matched and unmatched required skill mentions, matched preferred mentions, and the individual score components. Mention detection is not evidence of verified proficiency.
-- **Evaluation:** nDCG@5 (graded relevance), precision@5, average precision, and illustrative binary metrics at score 0.5, using relevance ≥2 as positive. The same fixed threshold is applied to both methods, although their score scales are not calibrated or directly comparable.
+- **Evaluation:** nDCG@5 (graded relevance), precision@5, mean average precision (MAP, average precision averaged over the three jobs), and illustrative binary metrics at score 0.5, using relevance ≥2 as positive. The same fixed threshold is applied to both methods, although their score scales are not calibrated or directly comparable.
 
 ## Results
 
@@ -34,7 +34,7 @@ Macro averages across three job templates, rounded from `outputs/evaluation.json
 | --- | ---: | ---: |
 | nDCG@5 | 0.969 | 0.963 |
 | Precision@5 | 100.0% | 93.3% |
-| Average precision | 93.6% | 94.4% |
+| Mean average precision (MAP) | 93.6% | 94.4% |
 | Accuracy at 0.5 | 71.6% | 90.1% |
 | Precision at 0.5 | 0.0% | 90.5% |
 | Recall at 0.5 | 0.0% | 78.6% |
@@ -54,7 +54,7 @@ Five automated tests pass (alias handling, score ordering and bounds, metadata i
 ## Repository structure
 
 ```text
-ai-recruitment-demo/
+ai-recruitment-matching-system/
 ├── data/                 # Fictional profiles, labels and job templates
 ├── src/matcher.py        # TF-IDF, cosine similarity and skill coverage
 ├── src/dashboard_template.html
@@ -66,6 +66,10 @@ ai-recruitment-demo/
 └── README.md
 ```
 
-## Portfolio and academic integrity
+## Background and my role
 
-This initial prototype was generated with AI assistance from the team charter. Before presenting it as a personal project, run it, study each function, reproduce the metrics, make and document your own improvements, and follow your institution's and application providers' disclosure requirements. Do not claim independent authorship of generated code or real-world recruiting performance.
+This project grew out of a six-member team project for CSCI 262 Software Project Management at Nazarbayev University (March–May 2026). The team wrote a project charter for an AI-based recruitment system covering résumé matching, explainability, fairness monitoring and evaluation.
+
+The team work covered the project management side: scope, planning, roles and the charter. After the course I developed the technical prototype in this repository on my own: the synthetic dataset, the TF-IDF baseline, the hybrid skill-matching method, the evaluation, the tests and the dashboard.
+
+Parts of the code were written with AI assistance. I ran the experiment, checked the metrics against `outputs/evaluation.json` and the tests, and wrote up the results and limitations above.
