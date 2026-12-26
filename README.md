@@ -46,7 +46,7 @@ Five automated tests pass (alias handling, score ordering and bounds, metadata i
 ## Failure cases and limitations
 
 - Profile C25 lists many keywords but no completed technical projects. The hybrid method may overrate it; skill mentions do not distinguish demonstrated experience from aspiration or negation.
-- The same authors created synthetic profiles, relevance labels and skill dictionary, so the benchmark is small, subjective and potentially optimistic. No independent holdout set, external annotators or real-world validation.
+- I created the synthetic profiles, relevance labels and skill dictionary myself, so the benchmark is small, subjective and potentially optimistic. No independent holdout set, external annotators or real-world validation.
 - TF-IDF is sensitive to phrasing and corpus composition. The hybrid uses fixed, heuristic weights, not learned model parameters.
 - Names and sensitive attributes are not collected. This does not eliminate proxies in free text or prove fairness. Real-world recruitment would require independent validation, meaningful human oversight, privacy/security review, legal compliance and comprehensive fairness evaluation. Do not use this prototype with real applicants.
 - The original charter's proposed 80% matching accuracy and 50% screening-time reduction are goals, not verified results. No human screening-time study, production deployment, security audit or real budget expenditure was performed.
